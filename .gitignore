@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+server/.token
+server/.tls/
+build/
+dist/
+*.spec

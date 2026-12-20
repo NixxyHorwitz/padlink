@@ -1,0 +1,9 @@
+{
+  "name": "PadLink",
+  "short_name": "PadLink",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#06060c",
+  "theme_color": "#06060c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

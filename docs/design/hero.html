@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Source of docs/hero.png. Render: chrome --headless=new --screenshot=hero.png --window-size=1600,820 hero.html -->
+<html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:820px;overflow:hidden;font-family:"Segoe UI",system-ui,sans-serif;color:#ecebff;
+background:radial-gradient(circle at 78% 40%,#2a1f66 0,transparent 55%),radial-gradient(circle at 10% 90%,#0f3b2a 0,transparent 45%),#07070d}
+.grid{position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px) 0 0/40px 40px}
+.copy{position:absolute;left:90px;top:150px;width:520px}
+.logo{font-size:92px;font-weight:900;letter-spacing:.04em;line-height:1;text-shadow:0 0 40px #8b6cff88}
+.logo span{color:#8b6cff}
+.tag{margin-top:18px;font-size:28px;font-weight:600;color:#cfcaff}
+ul{list-style:none;padding:0;margin-top:34px;display:grid;gap:14px}
+li{font-size:21px;color:#b5b3cf;display:flex;gap:12px;align-items:center}
+li i{width:10px;height:10px;border-radius:50%;flex:none}
+.phone{position:absolute;right:70px;top:120px;width:880px;height:420px;padding:16px;border-radius:56px;
+background:#111;box-shadow:0 0 0 2px #2b2b3a,0 40px 120px #000c,0 0 120px #8b6cff40;transform:rotate(-4deg)}
+.phone img{width:100%;height:100%;border-radius:42px;display:block}
+.win{position:absolute;left:610px;top:350px;width:215px;border-radius:10px;box-shadow:0 30px 80px #000d,0 0 0 1px #2b2b3a;transform:rotate(3deg)}
+.win img{width:100%;display:block;border-radius:10px}
+</style></head><body><div class="grid"></div>
+<div class="copy">
+  <div class="logo">PAD<span>LINK</span></div>
+  <div class="tag">Your phone is an Xbox controller.<br>Over Wi‑Fi. No app store, no cloud.</div>
+  <ul>
+    <li><i style="background:#2ee68a"></i>Full Xbox layout · multi-touch · up to 4 players</li>
+    <li><i style="background:#3b8cff"></i>Gyro aim, touchpad camera, haptics</li>
+    <li><i style="background:#ff4e64"></i>Game rumble → phone vibration + ambient light</li>
+    <li><i style="background:#ffc53d"></i>~1 ms on LAN · tiny 14‑byte packets</li>
+  </ul>
+</div>
+<div class="phone"><img src="../screenshots/pad.png"></div>
+<div class="win"><img src="../screenshots/desktop-app.png"></div>
+</body></html>
