@@ -1,17 +1,17 @@
 ---
-name: Bug report
-about: Something doesn't work
+name: Laporan bug
+about: Ada yang tidak jalan
 labels: bug
 ---
 
-**What happened**
+**Apa yang terjadi**
 
-**What you expected**
+**Seharusnya bagaimana**
 
-**Setup**
-- Pad Link version (bottom right of the PC window):
-- Windows version:
-- Phone + browser (e.g. Pixel 7 / Chrome, iPhone 15 / Safari):
-- Game (if relevant):
+**Perangkat**
+- Versi Pad Link (pojok kanan bawah jendela PC):
+- Versi Windows:
+- HP + browser (misal: Redmi Note 12 / Chrome, iPhone 13 / Safari):
+- Game (kalau ada hubungannya):
 
-**Log** — attach `%LOCALAPPDATA%\PadLink\padlink.log` if possible.
+**Log** — lampirkan `%LOCALAPPDATA%\PadLink\padlink.log` kalau bisa.

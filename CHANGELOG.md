@@ -1,15 +1,15 @@
-# Changelog
+# Catatan perubahan
 
 ## 1.0.0 — 2026-12-20
 
-First public release.
+Rilis publik pertama.
 
-- Desktop app for Windows: QR pairing, player list, driver status, one-click driver install,
-  firewall rule and Start Menu shortcut. No console, no browser window.
-- Phone UI: full Xbox layout, analog triggers, floating sticks with follow, D-pad, ABXY roll and chords.
-- Touchpad camera on the right side of the screen, optional hidden right stick.
-- Gyro aim / steer on either stick (HTTPS mode with a locally generated certificate).
-- Compact layout, tabbed settings with explicit Save.
-- Rumble forwarded to phone vibration, ambient light vignette, haptic clicks.
-- Up to 4 players, 500 ms failsafe, pairing code.
-- Installer (per-user, no admin) and portable zip.
+- Aplikasi desktop Windows: pairing lewat QR, daftar pemain, status driver, pasang driver sekali klik,
+  aturan firewall, dan shortcut Start Menu. Tanpa console, tanpa membuka browser.
+- UI di HP: layout Xbox lengkap, trigger analog, stik melayang yang ikut bergeser, D-pad, ABXY yang bisa digeser dan chord.
+- Touchpad kamera di sisi kanan layar, opsi sembunyikan stik kanan.
+- Gyro mode Bidik / Setir di stik kiri atau kanan (mode HTTPS dengan sertifikat lokal).
+- Layout ringkas, pengaturan per tab dengan tombol Simpan.
+- Rumble diteruskan ke getaran HP, ambient light vignette, getaran klik.
+- Sampai 4 pemain, failsafe 500 ms, kode pairing.
+- Installer (per user, tanpa admin) dan versi portable (zip).

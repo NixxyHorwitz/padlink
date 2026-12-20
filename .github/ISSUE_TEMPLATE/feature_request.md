@@ -1,9 +1,9 @@
 ---
-name: Feature request
-about: Suggest an idea
+name: Ide fitur
+about: Usulkan fitur baru
 labels: enhancement
 ---
 
-**What would you like Pad Link to do?**
+**Fitur apa yang kamu mau?**
 
-**Why / which game or situation?**
+**Untuk game atau situasi apa?**

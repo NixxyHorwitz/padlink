@@ -1,13 +1,16 @@
-# Contributing
+# Kontribusi
 
-Thanks for helping! Pad Link is small on purpose — plain HTML/CSS/JS on the phone and a
-small Python app on the PC — so please keep new dependencies to a minimum.
+Terima kasih sudah mau bantu! Pad Link sengaja dibuat kecil: HTML/CSS/JS polos di HP dan
+aplikasi Python kecil di PC. Jadi tolong hindari menambah dependensi baru kalau tidak perlu.
 
-1. `start.bat` sets up `.venv` and opens the app. For UI work without the driver:
-   `.venv\Scripts\python server\main.py --sim --no-auth`, then open `http://<pc-ip>:8080` on a phone
-   (or a desktop browser with device emulation at 844×390).
-2. Test on a real phone when you touch input or haptics — touch timing differs a lot from a mouse.
-3. Keep the UI text Indonesian-first (that's the main audience); README stays English.
-4. Open a pull request describing what you changed and how you tested it.
+1. Jalankan `start.bat` untuk menyiapkan `.venv` dan membuka aplikasi.
+   - Untuk mengerjakan UI tanpa driver, jalankan `.venv\Scripts\python server\main.py --sim --no-auth`.
+   - Lalu buka `http://<ip-pc>:8080` di HP, atau di browser desktop dengan emulasi perangkat 844×390.
+2. Kalau mengubah input atau getaran, tes di HP sungguhan. Timing sentuhan jari beda jauh dengan mouse.
+3. Teks UI pakai Bahasa Indonesia.
+4. Buka pull request yang menjelaskan apa yang diubah dan bagaimana kamu mengetesnya.
 
-Releases: bump `VERSION` in `server/paths.py`, add a `CHANGELOG.md` entry, then push a tag `vX.Y.Z`.
+**Rilis:**
+1. Naikkan `VERSION` di `server/paths.py`.
+2. Tambahkan catatan di `CHANGELOG.md`.
+3. Push tag `vX.Y.Z`.

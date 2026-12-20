@@ -1,213 +1,254 @@
 <div align="center">
 
-<img src="docs/hero.png" alt="Pad Link: phone as an Xbox controller over Wi-Fi" width="100%">
+<img src="docs/hero.png" alt="Pad Link: HP jadi controller Xbox lewat Wi-Fi" width="100%">
 
 # Pad Link
 
-**Turn any phone into an Xbox controller for your Windows PC over Wi‑Fi.**
-Nothing to install on the phone. No cloud. Games see a normal Xbox 360 controller.
+**Ubah HP jadi controller Xbox untuk PC Windows, lewat Wi‑Fi.**
+HP tidak perlu install aplikasi apa pun dan tidak ada yang lewat cloud. Game membacanya sebagai controller Xbox 360 biasa.
 
-[![Release](https://img.shields.io/github/v/release/NixxyHorwitz/padlink?color=8b6cff&label=download)](https://github.com/NixxyHorwitz/padlink/releases/latest)
-[![Platform](https://img.shields.io/badge/PC-Windows%2010%20%2F%2011-3b8cff)](#requirements)
-[![Phone](https://img.shields.io/badge/phone-Android%20%7C%20iPhone-2ee68a)](#requirements)
-[![License](https://img.shields.io/github/license/NixxyHorwitz/padlink?color=ffc53d)](LICENSE)
+[![Unduh](https://img.shields.io/github/v/release/NixxyHorwitz/padlink?color=8b6cff&label=unduh)](https://github.com/NixxyHorwitz/padlink/releases/latest)
+[![PC](https://img.shields.io/badge/PC-Windows%2010%20%2F%2011-3b8cff)](#kebutuhan)
+[![HP](https://img.shields.io/badge/HP-Android%20%7C%20iPhone-2ee68a)](#kebutuhan)
+[![Lisensi](https://img.shields.io/github/license/NixxyHorwitz/padlink?color=ffc53d&label=lisensi)](LICENSE)
 
-[Download](#install) · [How it works](#how-it-works) · [Features](#features) · [Panduan Bahasa Indonesia](docs/PANDUAN.md)
+[Unduh](#cara-install) · [Cara pakai](#cara-pakai) · [Fitur](#fitur) · [Masalah umum](#kalau-ada-masalah) · [English](docs/README.en.md)
 
 </div>
 
 ---
 
-## Why
+## Kenapa Pad Link?
 
-Want to play split‑screen co‑op with a friend but only have one controller? Pad Link lets your phone act as one. Open the Pad Link window on the PC, scan the QR code with your phone, and tap **Start**. Your phone's browser becomes the gamepad and the input goes straight to your PC over your home network.
+Mau main co‑op split‑screen bareng teman tapi controller-nya cuma satu? Pakai HP saja.
+Buka Pad Link di PC, scan QR pakai HP, tekan **Mulai**. Browser di HP langsung jadi gamepad, dan input dikirim **langsung dari HP ke PC** lewat jaringan rumah.
 
-- **Works with any game that supports an Xbox controller** (XInput), because Windows sees a real virtual Xbox 360 controller.
-- **Fast.** Input travels phone → PC directly over your local network, in 14‑byte packets. It is usually 1–5 ms on a decent Wi‑Fi.
-- **Light.** A small native window, about 35 MB of RAM, with no browser or console left open on the PC.
-- **Up to 4 players**, each with their own phone.
+<div align="center">
+<img src="docs/screenshots/real-setup.webp" width="560" alt="Main co-op split-screen pakai Pad Link di HP">
+<br><sub>Main co-op split-screen: satu pemain pakai HP dengan Pad Link</sub>
+</div>
 
-## Screenshots
+- **Jalan di semua game yang mendukung controller Xbox** (XInput), karena Windows melihatnya sebagai controller Xbox 360 sungguhan (virtual).
+- **Cepat.** Input berjalan langsung dari HP ke PC di jaringan lokal, dengan paket berukuran 14 byte. Di Wi‑Fi yang wajar, jedanya sekitar 1–5 ms.
+- **Ringan.** Jendela kecil bawaan Windows yang memakai sekitar 35 MB RAM, tanpa console atau browser yang terbuka di PC.
+- **Sampai 4 pemain**, masing-masing pakai HP sendiri.
 
-| Playing | Compact layout + touchpad camera |
+## Tampilan
+
+| Saat main | Layout ringkas + touchpad kamera |
 |---|---|
-| ![Gamepad](docs/screenshots/pad.png) | ![Compact layout with look pad](docs/screenshots/pad-compact-look.png) |
+| ![Gamepad](docs/screenshots/pad.png) | ![Layout ringkas dengan area lihat](docs/screenshots/pad-compact-look.png) |
 
-| PC app | Settings |
+| Aplikasi di PC | Pengaturan di HP |
 |---|---|
-| <img src="docs/screenshots/desktop-app.png" width="300" alt="Pad Link desktop window"> | ![Stick settings](docs/screenshots/settings-stik.png) ![Gyro settings](docs/screenshots/settings-gyro.png) |
+| <img src="docs/screenshots/desktop-app.png" width="300" alt="Jendela Pad Link di PC"> | ![Pengaturan stik](docs/screenshots/settings-stik.png) ![Pengaturan gyro](docs/screenshots/settings-gyro.png) |
 
-## Features
+## Fitur
 
 **Controller**
-- Full Xbox layout: two analog sticks, 8‑way D‑pad, A/B/X/Y, LB/RB, **analog LT/RT**, View/Guide/Menu, and L3/R3.
-- Multi‑touch on every control. You can roll your thumb across A/B/X/Y, and pressing between two buttons presses both (A+B chord).
-- **Floating sticks** with short travel. If your thumb runs past the edge, the stick center follows it, so changing direction is instant.
-- **Game deadzone compensation**, so small thumb movements already register in games.
-- Palm rejection and a larger D‑pad hit area, so fingers don't get in each other's way.
+- **Layout Xbox lengkap:** 2 stik analog, D‑pad 8 arah, A/B/X/Y, LB/RB, **LT/RT analog**, View/Guide/Menu, dan L3/R3.
+- **Multi‑touch di semua tombol.**
+  - Jempol bisa digeser dari satu tombol A/B/X/Y ke tombol lain.
+  - Menekan di celah dua tombol akan menekan keduanya sekaligus (chord A+B).
+- **Stik melayang (floating):**
+  - Cukup digeser pendek untuk mentok.
+  - Kalau jempol melewati tepi stik, titik tengahnya ikut bergeser, jadi waktu balik arah responsnya langsung.
+- **Kompensasi deadzone game:** gerakan jempol yang kecil sudah langsung terbaca di game.
+- **Penolakan telapak tangan** dan area sentuh D‑pad yang lebih lebar, supaya jari tidak saling mengganggu.
 
-**Camera & motion**
-- **Touchpad camera.** Swipe anywhere empty on the right half of the screen to look around. Swipe speed maps to the right stick. The right stick itself can be hidden.
-- **Gyro** on the left or right stick:
-  - *Aim* mode: rotating the phone moves the camera, like gyro aim on Switch or Steam Deck.
-  - *Steer* mode: tilting the phone steers, for racing games.
-  - Adjustable sensitivity, axis inversion, calibration, and "only while my thumb is on the screen".
+**Kamera & gerak**
+- **Touchpad kamera:**
+  - Usap area kosong di setengah kanan layar untuk melihat sekitar. Kecepatan usapan menjadi gerakan stik kanan.
+  - Stik kanan bisa disembunyikan.
+- **Gyro** bisa dipasang ke stik kiri atau kanan:
+  - **Mode Bidik:** putar HP untuk menggerakkan kamera, seperti gyro aim di Switch atau Steam Deck.
+  - **Mode Setir:** miringkan HP untuk menyetir, cocok untuk game balap.
+  - Bisa atur sensitivitas, balik arah, kalibrasi, dan "aktif hanya saat jempol menyentuh layar".
 
-**Feel**
-- **Rumble from the game is sent to your phone's vibration motor.** Strength is emulated with pulse width modulation: the heavy motor pulses slowly, the light motor buzzes quickly.
-- Short haptic "clicks" on presses and a bottom‑out click on the triggers.
-- **Ambient light vignette** for game events:
+**Rasa**
+- **Rumble dari game diteruskan ke getaran HP.**
+  - Kekuatan rumble ditiru dengan getaran berdenyut.
+  - Motor besar terasa sebagai denyut berat yang lambat, motor kecil sebagai dengung cepat.
+- **Getaran klik** setiap tombol ditekan, dan klik "mentok" saat trigger ditekan penuh.
+- **Ambient light vignette** untuk event tertentu:
 
-  | Event | Effect |
+  | Event | Efek |
   |---|---|
-  | Connected | Burst of your player color (green, blue, orange, pink) |
-  | Rumble | Red or amber glow and a small screen shake |
-  | Signal lost | Pulsing red glow |
-  | LT / RT pressed | The matching corner glows |
+  | Terhubung | Ledakan cahaya warna pemain (P1 hijau, P2 biru, P3 oranye, P4 pink) |
+  | Rumble | Cahaya merah atau amber, dan layar sedikit bergetar |
+  | Sinyal hilang | Cahaya merah berdenyut |
+  | LT / RT | Sudut atas menyala sesuai seberapa dalam trigger ditekan |
 
-**Layout & settings**
-- Compact layout option: View/Guide/Menu move to a small row at the top, leaving the middle of the screen free.
-- Settings are grouped in tabs and saved only when you press **Save**. Pad Link reads them back to confirm they were stored.
+**Layout & pengaturan**
+- **Mode ringkas:** View/Guide/Menu pindah ke baris kecil di atas, jadi bagian tengah layar lega.
+- **Pengaturan per tab** (Stik & Layar, Gyro, Efek).
+  - Pengaturan baru tersimpan setelah tombol **Simpan** ditekan.
+  - Setelah menyimpan, Pad Link mengecek ulang bahwa datanya benar-benar tersimpan.
 
-**PC app**
-- Shows the QR code, connected players, driver status and pairing code.
-- One‑click buttons to install the driver, allow the app through the firewall, and add it to the Start Menu.
-- Only one copy runs at a time. Opening it again brings the existing window to the front.
+**Aplikasi di PC**
+- **Satu jendela berisi semuanya:** QR, daftar pemain yang terhubung, status driver, dan kode pairing.
+- **Tombol sekali klik** untuk pasang driver, membuka firewall, dan menambahkan Pad Link ke Start Menu.
+- **Hanya satu yang jalan.** Kalau dibuka lagi, jendela yang sudah ada akan muncul ke depan.
 
-## Requirements
+## Kebutuhan
 
 | | |
 |---|---|
-| **PC** | Windows 10 or 11, 64‑bit |
-| **Driver** | [ViGEmBus](https://github.com/nefarius/ViGEmBus). The installer and the app can install it for you |
-| **Phone** | Any modern browser: Chrome on Android, or Safari on iPhone |
-| **Network** | Phone and PC on the **same Wi‑Fi / LAN** |
+| **PC** | Windows 10 / 11, 64‑bit |
+| **Driver** | [ViGEmBus](https://github.com/nefarius/ViGEmBus). Bisa dipasang langsung dari installer atau dari aplikasi Pad Link |
+| **HP** | Browser modern: Chrome di Android, atau Safari di iPhone |
+| **Jaringan** | HP dan PC di **Wi‑Fi / LAN yang sama** |
 
-## Install
+## Cara install
 
-### Option A: Installer (recommended)
+### Pilihan A: Installer (disarankan)
 
-1. Download **`PadLink-x.y.z-setup.exe`** from the [latest release](https://github.com/NixxyHorwitz/padlink/releases/latest).
-2. Run it. It installs for your user only, so it doesn't need admin rights. Leave **"Install the ViGEmBus driver"** ticked the first time.
-3. Open **Pad Link** from the Start Menu (press <kbd>Win</kbd> and type "Pad Link").
+1. Unduh **`PadLink-x.y.z-setup.exe`** dari [rilis terbaru](https://github.com/NixxyHorwitz/padlink/releases/latest).
+2. Jalankan installer-nya. Tidak perlu izin admin karena Pad Link hanya dipasang untuk akun Windows kamu.
+   - Saat pertama kali install, biarkan opsi **"Install the ViGEmBus driver"** tetap dicentang, lalu setujui installer driver yang muncul.
+3. Buka Pad Link dari Start Menu: tekan <kbd>Win</kbd>, lalu ketik **Pad Link**.
 
-### Option B: Portable zip
+### Pilihan B: Portable (zip)
 
-1. Download **`PadLink-x.y.z-win64.zip`**, extract it anywhere, and run `PadLink.exe`.
-2. If the window shows **"ViGEmBus belum terpasang"**, click **Pasang driver** (Install driver).
-3. Optional: click **Tambah ke Start Menu** (Add to Start Menu).
+1. Unduh **`PadLink-x.y.z-win64.zip`**, ekstrak di mana saja, lalu jalankan `PadLink.exe`.
+2. Kalau tertulis **"ViGEmBus belum terpasang"**, klik **Pasang driver**.
+3. Kalau mau, klik **Tambah ke Start Menu**.
 
-> **Windows SmartScreen** may warn about an unknown publisher, because the app isn't code‑signed. Click **More info → Run anyway**. You can check the file against `SHA256SUMS.txt` in the release.
+> **Peringatan Windows SmartScreen.** Windows mungkin menampilkan *"Windows protected your PC"* karena aplikasi ini belum ditandatangani sertifikat berbayar. Klik **More info → Run anyway**. Keaslian file bisa dicek dengan `SHA256SUMS.txt` di halaman rilis.
 
-## Usage
+## Cara pakai
 
-1. Start **Pad Link** on the PC. A window with a QR code appears.
-2. Connect the phone to the **same Wi‑Fi** as the PC.
-3. Scan the QR code with the phone camera, then tap **TEKAN UNTUK MULAI** (Start). The page goes fullscreen and switches to landscape.
-4. Play. To check that it works, press <kbd>Win</kbd>+<kbd>R</kbd> → `joy.cpl`.
+1. **Buka Pad Link di PC.** Jendela berisi QR akan muncul.
+2. **Sambungkan HP ke Wi‑Fi yang sama** dengan PC.
+3. **Scan QR pakai kamera HP**, lalu tekan **TEKAN UNTUK MULAI**. Layar HP akan masuk mode penuh dan berputar ke landscape.
+4. **Main.** Untuk mengecek, tekan <kbd>Win</kbd>+<kbd>R</kbd>, lalu ketik `joy.cpl`. Controller Xbox akan muncul di daftar.
 
-**Windows Firewall:** the first time, allow Pad Link on **Private** networks. If your phone can't connect, click **Izinkan firewall** (Allow firewall) in the app and make sure your Wi‑Fi network is set to *Private* in Windows.
+**Main bareng?** Setiap HP cukup scan QR yang sama, sampai 4 pemain.
 
-**iPhone fullscreen:** iOS doesn't let web pages go fullscreen. Tap **Share → Add to Home Screen** and open Pad Link from the home screen instead. iOS also doesn't allow web pages to vibrate, so you get the light effects without vibration.
+**Firewall.** Saat pertama kali jalan, izinkan Pad Link di jaringan **Private**. Kalau HP tidak bisa tersambung:
+- Klik **Izinkan firewall** di jendela Pad Link.
+- Pastikan jaringan Wi‑Fi di Windows diset **Private**.
 
-### Gyro (needs HTTPS)
+**Layar penuh di iPhone.** iOS tidak mengizinkan halaman web masuk mode layar penuh. Caranya:
+1. Tekan **Share → Add to Home Screen**.
+2. Buka Pad Link dari home screen.
 
-Browsers only give motion sensor data to HTTPS pages. Pad Link also serves HTTPS on port **8081** with a certificate generated on your own PC.
+iPhone juga tidak mengizinkan halaman web membuat HP bergetar, jadi yang tetap jalan hanya efek cahayanya.
 
-1. On the phone: ⚙ → **Gyro** → pick a stick → **Buka mode HTTPS** (Open HTTPS mode). You can also switch the PC app to **Gyro (HTTPS)** and scan that QR code.
-2. Accept the certificate warning: *Advanced → Proceed* in Chrome, or *Show Details → visit this website* in Safari. The certificate was made by your own PC, so this is expected.
-3. On iPhone, tap **Izinkan sensor gerak** (Allow motion sensors).
+### Gyro (perlu HTTPS)
 
-## How it works
+Browser hanya memberi data sensor gerak ke halaman HTTPS. Karena itu Pad Link juga membuka HTTPS di port **8081**, dengan sertifikat yang dibuat oleh PC kamu sendiri.
+
+1. **Buka mode HTTPS.** Di HP, tekan ⚙ → tab **Gyro** → pilih stik → **Buka mode HTTPS**.
+   - Atau di jendela PC, pilih **Gyro (HTTPS)** lalu scan QR-nya.
+2. **Terima peringatan sertifikat.** Pilih **Advanced → Proceed** (Chrome) atau **Show Details → visit this website** (Safari). Ini aman karena sertifikatnya dibuat oleh PC kamu sendiri.
+3. **Khusus iPhone:** tekan **Izinkan sensor gerak**.
+4. **Kalibrasi.** Pegang HP seperti saat main, lalu tekan **Kalibrasi**.
+
+### Pengaturan di HP (ikon ⚙)
+
+| Tab | Isi |
+|---|---|
+| **Stik & Layar** | Sensitivitas stik, deadzone, kompensasi deadzone game, *Layar kanan untuk lihat*, *Sembunyikan stik kanan*, tombol tengah ringkas |
+| **Gyro** | Stik yang dikontrol, mode Bidik/Setir, sumbu horizontal, sensitivitas, balik arah, kalibrasi |
+| **Efek** | Getaran, kekuatan getar, ambient light, kilau tombol, goyang layar, tes rumble |
+
+## Cara kerja
 
 ```
- Phone (browser)                         PC (Pad Link.exe)
+ HP (browser)                            PC (Pad Link.exe)
 ┌──────────────────┐  WebSocket, LAN   ┌──────────────────────────┐      ┌──────────┐
-│ web UI (HTML/JS) │ ── 14‑byte state ─►│ aiohttp server            │─────►│ ViGEmBus │──► game (XInput)
-│ touch · gyro     │ ◄── rumble JSON ── │ virtual Xbox 360 per slot │◄─────│  driver  │◄── rumble
+│ web UI (HTML/JS) │ ── state 14 byte ─►│ server aiohttp            │─────►│ ViGEmBus │──► game (XInput)
+│ sentuh · gyro    │ ◄── rumble JSON ── │ Xbox 360 virtual per slot │◄─────│  driver  │◄── rumble
 └──────────────────┘                    └──────────────────────────┘      └──────────┘
 ```
 
-- The PC hosts the web UI itself, so the phone only needs a browser.
-- **State packet** (`<BBHBBhhhh`): type, sequence number, button bits (XUSB), LT, RT, LX, LY, RX, RY. It is sent on change at up to about 120 Hz, plus a keepalive every 100 ms.
-- **Failsafe:** if no packet arrives for 500 ms, all inputs reset to neutral, so your character doesn't keep running.
-- **Pairing:** a 6‑character code stored on the PC and included in the QR code. **Ganti kode** (Change code) in the app makes a new one.
+- **UI ada di PC.** Halaman gamepad di-host oleh PC sendiri, jadi HP cukup punya browser.
+- **Paket state** (`<BBHBBhhhh`):
+  - Isinya: tipe, nomor urut, bit tombol (XUSB), LT, RT, LX, LY, RX, RY.
+  - Dikirim setiap ada perubahan (maksimal sekitar 120 Hz), plus keepalive setiap 100 ms.
+- **Failsafe.** Kalau selama 500 ms tidak ada paket masuk, semua input di-reset ke netral, jadi karakter tidak "lari sendiri".
+- **Pairing.** Kodenya 6 karakter, disimpan di PC dan ikut di dalam QR. Tombol **Ganti kode** membuat kode baru.
 
-## Troubleshooting
+## Kalau ada masalah
 
-| Problem | Fix |
+| Masalah | Solusi |
 |---|---|
-| Phone can't open the page | Same Wi‑Fi? Wi‑Fi set to *Private*? Click **Izinkan firewall**. Some routers have "AP/client isolation" turned on; turn it off or use another network. |
-| Connected but the game doesn't react | The driver must show **ViGEmBus aktif**. Check `joy.cpl`. Some games only read the first controller, so close other controller tools. |
-| Wrong IP in the QR code (VPN / virtual adapters) | Set the environment variable `PADLINK_IP=192.168.x.y` and restart Pad Link. |
-| "Kode salah" (wrong code) on the phone | Scan the QR code again, or type the code shown in the app. |
-| Gyro does nothing | Use HTTPS mode (see above). Some cheap phones have no gyroscope. |
-| No vibration | iPhone doesn't support web vibration. On Android, check the phone isn't in silent or battery‑saver mode. |
+| HP tidak bisa membuka halaman | Cek apakah HP dan PC di Wi‑Fi yang sama, dan Wi‑Fi di Windows diset *Private*. Klik **Izinkan firewall**. Beberapa router punya fitur "AP/client isolation"; matikan fitur itu atau pakai jaringan lain. |
+| Sudah tersambung tapi game tidak merespons | Di jendela PC harus tertulis **ViGEmBus aktif**. Cek juga di `joy.cpl`. Beberapa game hanya membaca controller pertama, jadi tutup aplikasi controller lain. |
+| IP di QR salah (karena VPN atau VirtualBox) | Buat environment variable `PADLINK_IP=192.168.x.y` berisi IP Wi‑Fi PC, lalu buka ulang Pad Link. |
+| Muncul "KODE SALAH" di HP | Scan ulang QR, atau ketik kode yang tampil di jendela PC. |
+| Gyro tidak bergerak | Pakai mode HTTPS (lihat [Gyro](#gyro-perlu-https)). Beberapa HP murah memang tidak punya gyroscope. |
+| HP tidak bergetar | iPhone memang tidak mendukung getaran dari halaman web. Di Android, pastikan HP tidak dalam mode senyap atau hemat baterai. |
 
-Logs, the pairing code and the certificate are stored in `%LOCALAPPDATA%\PadLink` (the **Folder data** link in the app).
+Log, kode pairing, dan sertifikat tersimpan di `%LOCALAPPDATA%\PadLink`. Folder ini bisa dibuka lewat tombol **Folder data** di aplikasi.
 
-## Build from source
+## Menjalankan dari source code
 
 ```bash
 git clone https://github.com/NixxyHorwitz/padlink.git
 cd padlink
-start.bat            # creates .venv, installs dependencies, opens the app
+start.bat            # membuat .venv, install dependensi, lalu membuka aplikasi
 ```
 
 <details>
-<summary>Manual setup, console mode, and building the release</summary>
+<summary>Setup manual, mode console, dan cara build rilis</summary>
 
 ```bash
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
-.venv\Scripts\pythonw PadLink.pyw              # desktop app
-.venv\Scripts\python server\main.py --sim      # console server, no driver needed
+.venv\Scripts\pythonw PadLink.pyw              # aplikasi desktop
+.venv\Scripts\python server\main.py --sim      # server console, tanpa driver
 ```
 
-Console options: `--port 8080`, `--sim`, `--no-auth`, `--no-browser`, `-v`.
+Opsi untuk mode console: `--port 8080`, `--sim`, `--no-auth`, `--no-browser`, `-v`.
 
-Build the app folder and zip (the installer is built by CI with Inno Setup):
+Build folder aplikasi dan zip (installer dibuat oleh CI memakai Inno Setup):
 
 ```bash
 .venv\Scripts\pip install -r requirements-dev.txt
 .venv\Scripts\python tools\build.py            # -> dist\PadLink, dist\PadLink-x.y.z-win64.zip
 ```
 
-Pushing a tag `vX.Y.Z` runs [`.github/workflows/release.yml`](.github/workflows/release.yml), which builds the zip and installer and publishes a GitHub Release. Screenshots are regenerated with `tools/screenshots.py`.
+Setiap tag `vX.Y.Z` yang di-push akan menjalankan [`.github/workflows/release.yml`](.github/workflows/release.yml). Workflow itu membuat zip dan installer, lalu menerbitkannya sebagai GitHub Release. Screenshot di README dibuat ulang dengan `tools/screenshots.py`.
 
 </details>
 
 ```
-PadLink.pyw            desktop app entry (no console)
+PadLink.pyw            pintu masuk aplikasi desktop (tanpa console)
 server/
-  gui.py               desktop window (Tkinter)
-  main.py              HTTP/WebSocket server, pairing, failsafe, HTTPS
-  controller.py        ViGEmBus wrapper (falls back to simulation)
-  protocol.py          packet format
-  paths.py             app/data locations, version
-web/                   phone UI: plain HTML/CSS/JS, no framework
-  controls.js          multi-touch → stick/button state, touchpad camera
-  gyro.js              motion sensors → stick
-  fx.js                haptics + ambient light
-  net.js               WebSocket link, binary packets
-installer/             Inno Setup script
-tools/                 build, icon and screenshot scripts
+  gui.py               jendela desktop (Tkinter)
+  main.py              server HTTP/WebSocket, pairing, failsafe, HTTPS
+  controller.py        wrapper ViGEmBus (fallback ke mode simulasi)
+  protocol.py          format paket
+  paths.py             lokasi file aplikasi/data, versi
+web/                   UI di HP: HTML/CSS/JS polos, tanpa framework
+  controls.js          multi-touch → stik/tombol, touchpad kamera
+  gyro.js              sensor gerak → stik
+  fx.js                getaran + ambient light
+  net.js               koneksi WebSocket, paket biner
+installer/             script Inno Setup
+tools/                 script build, ikon, dan screenshot
 ```
 
-## Security & privacy
+## Keamanan & privasi
 
-- Everything stays on your local network. There is no account, analytics, or internet connection.
-- A phone needs the pairing code to connect. The `/pair` debug page only opens on the PC itself.
-- The HTTPS certificate is created and stored on your PC only.
+- **Semua tetap di jaringan lokal.** Tidak ada akun, tidak ada analitik, dan aplikasi tidak memakai internet.
+- **HP butuh kode pairing untuk tersambung.** Halaman debug `/pair` hanya bisa dibuka dari PC itu sendiri.
+- **Sertifikat HTTPS dibuat dan disimpan hanya di PC kamu.**
 
-## Credits
+## Kontribusi
 
-- [ViGEmBus](https://github.com/nefarius/ViGEmBus) by Nefarius (virtual controller driver, BSD‑3‑Clause)
-- [vgamepad](https://github.com/yannbouteiller/vgamepad) (Python bindings, MIT)
+Laporan bug dan ide fitur ditunggu di [Issues](https://github.com/NixxyHorwitz/padlink/issues). Kalau mau kirim kode, baca [CONTRIBUTING.md](CONTRIBUTING.md) dulu.
+
+## Kredit
+
+- [ViGEmBus](https://github.com/nefarius/ViGEmBus) oleh Nefarius: driver controller virtual (BSD‑3‑Clause)
+- [vgamepad](https://github.com/yannbouteiller/vgamepad): binding Python (MIT)
 - [aiohttp](https://github.com/aio-libs/aiohttp), [qrcode](https://github.com/lincolnloop/python-qrcode), [cryptography](https://github.com/pyca/cryptography)
 
-Pad Link is an independent project and is not affiliated with or endorsed by Microsoft. "Xbox" is a trademark of Microsoft Corporation.
+Pad Link adalah proyek independen dan tidak berafiliasi dengan Microsoft. "Xbox" adalah merek dagang Microsoft Corporation.
 
-## License
+## Lisensi
 
 [MIT](LICENSE)

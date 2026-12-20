@@ -1,13 +1,13 @@
-## Download
+## Unduh
 
-| File | For |
+| File | Untuk |
 |---|---|
-| **`PadLink-*-setup.exe`** | Recommended. Installs Pad Link (no admin needed) and can install the ViGEmBus driver. |
-| `PadLink-*-win64.zip` | Portable. Extract and run `PadLink.exe`. |
-| `SHA256SUMS.txt` | Checksums to verify the download. |
+| **`PadLink-*-setup.exe`** | Disarankan. Memasang Pad Link (tanpa admin) dan bisa sekalian memasang driver ViGEmBus. |
+| `PadLink-*-win64.zip` | Portable. Ekstrak lalu jalankan `PadLink.exe`. |
+| `SHA256SUMS.txt` | Checksum untuk mengecek keaslian file. |
 
-**Quick start:** open Pad Link on the PC → scan the QR code with your phone (same Wi‑Fi) → tap *Start*.
+**Mulai cepat:** buka Pad Link di PC → scan QR pakai HP (Wi‑Fi yang sama) → tekan *TEKAN UNTUK MULAI*.
 
-Windows SmartScreen may say "unknown publisher" because the app isn't code-signed: *More info → Run anyway*.
+Windows SmartScreen mungkin menampilkan "unknown publisher" karena aplikasi belum ditandatangani: klik *More info → Run anyway*.
 
-See the [README](https://github.com/NixxyHorwitz/padlink#readme) for gyro setup and troubleshooting, and the [CHANGELOG](https://github.com/NixxyHorwitz/padlink/blob/main/CHANGELOG.md) for what's new.
+Panduan gyro dan solusi masalah ada di [README](https://github.com/NixxyHorwitz/padlink#readme). Daftar perubahan ada di [CHANGELOG](https://github.com/NixxyHorwitz/padlink/blob/main/CHANGELOG.md).
