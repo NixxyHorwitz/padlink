@@ -22,4 +22,10 @@ if errorlevel 1 (
   copy /y requirements.txt ".venv\deps.ok" >nul
 )
 
-start "" ".venv\Scripts\pythonw.exe" PadLink.pyw %*
+rem Use the base pythonw.exe: the venv's pythonw redirector can start console python.exe
+rem (a terminal window pops up). PadLink.pyw adds .venv\Lib\site-packages itself.
+set "PYW=.venv\Scripts\pythonw.exe"
+for /f "tokens=1,* delims== " %%a in ('findstr /b /c:"home" ".venv\pyvenv.cfg"') do (
+  if exist "%%b\pythonw.exe" set "PYW=%%b\pythonw.exe"
+)
+start "" "%PYW%" PadLink.pyw %*

@@ -95,9 +95,12 @@ def launch_target():
     """(exe, args) that start this app without a console."""
     if paths.FROZEN:
         return sys.executable, ""
-    exe = Path(sys.executable)
-    pyw = exe.with_name("pythonw.exe")
-    return str(pyw if pyw.exists() else exe), f'"{paths.BUNDLE / "PadLink.pyw"}"'
+    # base pythonw, not the venv redirector (which may start console python.exe);
+    # PadLink.pyw adds the venv's site-packages itself
+    for pyw in (Path(sys.base_prefix) / "pythonw.exe", Path(sys.executable).with_name("pythonw.exe")):
+        if pyw.exists():
+            return str(pyw), f'"{paths.BUNDLE / "PadLink.pyw"}"'
+    return sys.executable, f'"{paths.BUNDLE / "PadLink.pyw"}"'
 
 
 def create_start_menu_link():
